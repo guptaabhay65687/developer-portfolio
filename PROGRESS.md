@@ -4,19 +4,19 @@
 ---
 
 ## HackerRank
-- Profile URL : https://www.hackerrank.com/profile/<your-hr-username>
+- Profile URL : https://www.hackerrank.com/profile/h2601730201
 - Problems solved : 3 (Say Hello, Python If-Else, Arithmetic Operators)
 - Skill test taken : Python (Basic)
 - Certificate : Pending | N/A
 
 ## LeetCode
-- Profile URL : https://leetcode.com/u/<your-lc-username>
+- Profile URL : https://leetcode.com/u/akg_1245/
 - Easy attempted : 2 (Two Sum, Palindrome Number)
 - Easy solved : 2
 - Medium attempted : 0
 
 ## freeCodeCamp
-- Profile URL : https://www.freecodecamp.org/<your-fcc-username>
+- Profile URL : https://www.freecodecamp.org/fcc-3f54df0b-ac11-4a15-82d0-8fd3de3fcbc5
 - Current track : Responsive Web Design
 - Steps completed : 25 / approx. 300 hours for full certification
 
